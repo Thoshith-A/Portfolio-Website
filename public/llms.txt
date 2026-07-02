@@ -1,0 +1,46 @@
+# Thoshith A
+
+> Thoshith A (also written A Thoshith) is the Founder & Head of Technology of
+> AgroScope Global, an AI-powered agritech platform that transforms
+> agricultural waste into sustainable economic value. He is a final-year
+> Computer Science engineer at SRM Institute of Science and Technology, with
+> professional experience across HealthEdge, PayU and AWS. Official website:
+> https://www.athoshith.in/
+
+## Identity
+
+- Name: Thoshith A (given name: Thoshith; also searched as "A Thoshith")
+- Role: Founder & Head of Technology, AgroScope Global (https://www.agro-scope.online)
+- Education: B.Tech Computer Science (Core), SRM Institute of Science and Technology, 2023–2027, India
+- Email: athoshith1@gmail.com
+- LinkedIn: https://www.linkedin.com/in/thoshith-a-31923128b/
+- GitHub: https://github.com/Thoshith-A
+- Canonical website: https://www.athoshith.in/
+
+## Experience
+
+- Product Development Intern, HealthEdge (UST HealthProof) — Jun 2026–present, Bengaluru, India. Healthcare product work following HealthProof's merger with HealthEdge.
+- Founder & Head of Technology, AgroScope Global — Feb 2026–present. AI-powered agritech platform connecting farmers, startups, and industries; transforms agricultural waste into economic value.
+- Software Engineer I (Intern), Payment Systems, PayU — Jan 2026–Apr 2026, Chennai, India. Built a payment gateway simulator with Java 17, Spring Boot, and microservices.
+- Research Intern, Indian Institute of Technology, Ropar (IIT Ropar) — Mar 2025–May 2025. B2B platform development; selected after Top 1% national rank in Programming (Java).
+- AWS Cloud Virtual Intern, AWS Academy — Jan 2024–Mar 2024. Cloud Foundations: EC2, S3, IAM, VPC.
+- R&D Analyst, Placfv's (SRM Placement Student Team) — Oct 2023–Oct 2025. Talent-intelligence research across Fortune 500 recruiters.
+
+## Distinctions
+
+- Top 1% in India, Programming in Java (NPTEL, Nov 2024)
+- Top 2% in India, Machine Learning (NPTEL, Sep 2025)
+- 1st Place, HackMind National Hackathon (Mar 2026)
+- Triple 1st Place, COMMEX '26 inter-university competition (Feb 2026)
+- Second Prize, IMPACT4SDG 2026, SRMIST (Jan 2026)
+- Executive Committee Member, IEEE Student Branch (2024–present)
+- Executive Board Member, Aaruush, SRM University (2023–2025)
+
+## Projects
+
+- Resonant — AI-native CRM for D2C brands: churn prediction, campaign personalization, omnichannel routing. https://resonate-crm-crm.vercel.app/
+- AgroScope — agri-waste intelligence platform connecting farm waste to industries at zero cost to farmers. https://www.agro-scope.online
+
+## Skills
+
+Java, Spring Boot, Microservices, Machine Learning, Generative AI, AWS Cloud, SQL, Product Development

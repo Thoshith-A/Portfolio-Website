@@ -1,4 +1,44 @@
+# Search engine crawlers — welcome
 User-agent: *
 Allow: /
+
+# AI assistant / LLM crawlers — explicitly welcome.
+# Search-time retrieval (how ChatGPT/Gemini/Claude answer "who is Thoshith A"):
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Model-training crawlers (inclusion in future AI model knowledge):
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Plain-text site summary for LLMs (most AI crawlers do not execute JS):
+# https://www.athoshith.in/llms.txt
 
 Sitemap: https://www.athoshith.in/sitemap.xml
