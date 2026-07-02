@@ -692,6 +692,40 @@ html.lenis body {
   line-height: 0.92;
   letter-spacing: -0.02em;
 }
+/* clickable project title → live site */
+.work-name-link {
+  display: inline-block;
+  transition: color 0.4s var(--ease-expo);
+}
+.work-name-link:hover {
+  color: var(--accent);
+}
+/* explicit "View live" call-to-action */
+.work-visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  margin-top: 1.8rem;
+  padding-bottom: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 1px solid rgba(201, 162, 75, 0.4);
+  transition: color 0.3s var(--ease-expo), border-color 0.3s var(--ease-expo);
+}
+.work-visit:hover {
+  color: var(--accent-2);
+  border-color: var(--accent-2);
+}
+.work-visit .arrow {
+  transition: transform 0.3s var(--ease-expo);
+}
+.work-visit:hover .arrow {
+  transform: translate(2px, -2px);
+}
 .work-tagline {
   font-family: var(--font-serif);
   font-style: italic;

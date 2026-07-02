@@ -41,12 +41,27 @@ function WorkItem({ project }: { project: (typeof projects)[number] }) {
     return () => io.disconnect()
   }, [project.index, setChapter])
 
+  const name = <SplitText lines={[project.name]} as="h3" className="work-name" />
+
   return (
     <div ref={ref} className="work-item">
       <p className="label-mono" style={{ marginBottom: '1.4rem' }}>
         {project.meta}
       </p>
-      <SplitText lines={[project.name]} as="h3" className="work-name" />
+      {project.link ? (
+        <a
+          className="work-name-link"
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-cursor="hover"
+          aria-label={`Visit ${project.name} (opens in a new tab)`}
+        >
+          {name}
+        </a>
+      ) : (
+        name
+      )}
       <p className="work-tagline">{project.tagline}</p>
       <Reveal delay={0.05}>
         <p className="work-desc" style={{ marginTop: '1.6rem' }}>
@@ -59,6 +74,17 @@ function WorkItem({ project }: { project: (typeof projects)[number] }) {
             </span>
           ))}
         </div>
+        {project.link && (
+          <a
+            className="work-visit"
+            href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cursor="hover"
+          >
+            View live <span className="arrow">↗</span>
+          </a>
+        )}
       </Reveal>
     </div>
   )
