@@ -16,6 +16,8 @@ export default function Work() {
         <Reveal>
           <p className="section-index">05 — Selected Work</p>
         </Reveal>
+        {/* keeps the heading outline intact (h1 → h2 → h3 project names) */}
+        <h2 className="sr-only">Selected work</h2>
 
         {projects.map((p) => (
           <WorkItem key={p.index} project={p} />

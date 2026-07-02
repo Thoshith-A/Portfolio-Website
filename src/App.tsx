@@ -1,10 +1,10 @@
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { useReducedMotionSync } from './lib/useReducedMotion'
 import { useIsMobileSync } from './lib/useIsMobile'
 import { useSmoothScroll } from './lib/lenis'
 import { useStore } from './lib/store'
 
-import Scene from './three/Scene'
+import ErrorBoundary from './components/ErrorBoundary'
 import Cursor from './components/Cursor'
 import Preloader from './components/Preloader'
 import Nav from './components/Nav'
@@ -19,6 +19,11 @@ import Honors from './components/Honors'
 import Gallery from './components/Gallery'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+
+// The three.js stage is ~1.1 MB of JS — lazy-load it so the hero text and
+// headshot (the LCP) paint immediately; the Preloader masks the scene's
+// arrival, so there is zero visual difference.
+const Scene = lazy(() => import('./three/Scene'))
 
 const MARQUEE = [
   'Product Engineering',
@@ -58,9 +63,15 @@ export default function App() {
         <div className="aurora-blob b3" />
       </div>
 
-      {/* the cinematic 3D stage (fixed, behind content) — ambient gold glow */}
+      {/* the cinematic 3D stage (fixed, behind content) — ambient gold glow.
+          ErrorBoundary: if WebGL init fails (crawlers, blocked GPUs), the
+          backdrop silently disappears but ALL content still renders. */}
       <div className="webgl-wrap" aria-hidden>
-        <Scene />
+        <ErrorBoundary>
+          <Suspense fallback={null}>
+            <Scene />
+          </Suspense>
+        </ErrorBoundary>
       </div>
       <div className="stage-scrim" aria-hidden />
 

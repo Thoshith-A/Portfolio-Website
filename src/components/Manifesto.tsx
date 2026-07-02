@@ -29,9 +29,9 @@ export default function Manifesto() {
         <div className="manifesto-main">
           <Reveal delay={0.05}>
             <p className="manifesto-lead">
-              <span className="dropcap">A</span>final-year Computer Science engineer at SRM Institute of Science and
-              Technology — <span className="hl">Founder &amp; Head of Technology of AgroScope Global</span>, with
-              experience across <span className="hl">HealthEdge, PayU and AWS</span>.
+              <span className="dropcap">T</span>hoshith A is a final-year Computer Science engineer at SRM Institute
+              of Science and Technology — <span className="hl">Founder &amp; Head of Technology of AgroScope Global</span>,
+              with experience across <span className="hl">HealthEdge, PayU and AWS</span>.
             </p>
           </Reveal>
           <Reveal delay={0.1}>

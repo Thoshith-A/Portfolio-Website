@@ -31,9 +31,10 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/thoshith-a-31923128b/', // confirmed
 
   // --- Headshot ---
-  // Drop your photo at: public/headshot.jpg  (it appears automatically).
+  // Photo lives at public/thoshith-a.jpg (name-bearing filename = image-SEO
+  // signal; also referenced by index.html og:image + JSON-LD + preload).
   // Until it exists, an elegant "TA" monogram is shown instead.
-  headshot: '/headshot.jpg',
+  headshot: '/thoshith-a.jpg',
   initials: 'TA',
 } as const
 

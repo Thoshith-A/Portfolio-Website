@@ -42,17 +42,24 @@ export default function SplitText({
       return
     }
     const ctx = gsap.context(() => {
-      gsap.set(words, { yPercent: 120, opacity: 0, filter: 'blur(8px)' })
-      gsap.to(words, {
-        yPercent: 0,
-        opacity: 1,
-        filter: 'blur(0px)',
-        duration: 1.1,
-        ease: 'expo.out',
-        stagger,
-        delay,
-        scrollTrigger: { trigger: el, start, once: true },
-      })
+      // immediateRender:false → words stay fully visible until the tween
+      // actually starts, so a crawler render snapshot never captures a
+      // hidden h1 (hidden text is devalued by search engines).
+      gsap.fromTo(
+        words,
+        { yPercent: 120, opacity: 0, filter: 'blur(8px)' },
+        {
+          yPercent: 0,
+          opacity: 1,
+          filter: 'blur(0px)',
+          duration: 1.1,
+          ease: 'expo.out',
+          stagger,
+          delay,
+          immediateRender: false,
+          scrollTrigger: { trigger: el, start, once: true },
+        },
+      )
     }, el)
     return () => ctx.revert()
   }, [reducedMotion, stagger, delay, start])

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <span>{profile.name}</span>
       <span>{profile.locationShort}</span>
-      <span>Designed &amp; engineered with care · © 2026</span>
+      <span>© 2026 {profile.name} · www.athoshith.in</span>
     </footer>
   )
 }

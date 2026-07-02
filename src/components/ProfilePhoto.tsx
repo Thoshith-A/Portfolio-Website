@@ -24,6 +24,9 @@ export default function ProfilePhoto({ className = '' }: Props) {
             onError={() => setOk(false)}
             loading="eager"
             decoding="async"
+            fetchPriority="high"
+            width={932}
+            height={872}
           />
         ) : (
           <div className="portrait-monogram" aria-label={profile.name}>

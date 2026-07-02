@@ -8,13 +8,19 @@
     <title>Thoshith A — Founder &amp; Head of Technology, AgroScope Global</title>
     <meta
       name="description"
-      content="Thoshith A — Founder &amp; Head of Technology of AgroScope Global, with experience across HealthEdge, PayU and AWS. A cinematic portfolio: an atelier of systems that turn raw inputs into refined value."
+      content="Thoshith A (also written A Thoshith) — Founder &amp; Head of Technology of AgroScope Global, with experience across HealthEdge, PayU and AWS. A cinematic portfolio: an atelier of systems that turn raw inputs into refined value."
     />
     <meta name="author" content="Thoshith A" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://www.athoshith.in/" />
 
+    <!-- LCP image: discovered immediately instead of after JS boots -->
+    <link rel="preload" as="image" href="/thoshith-a.jpg" fetchpriority="high" />
+
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Thoshith" />
+    <meta property="profile:last_name" content="A" />
     <meta property="og:site_name" content="Thoshith A" />
     <meta property="og:url" content="https://www.athoshith.in/" />
     <meta property="og:title" content="Thoshith A — Founder &amp; Head of Technology, AgroScope Global" />
@@ -22,15 +28,19 @@
       property="og:description"
       content="Founder &amp; Head of Technology of AgroScope Global · Experience across HealthEdge, PayU and AWS. The Atelier of Systems."
     />
-    <meta property="og:image" content="https://www.athoshith.in/headshot.jpg" />
+    <meta property="og:image" content="https://www.athoshith.in/thoshith-a.jpg" />
+    <meta property="og:image:width" content="932" />
+    <meta property="og:image:height" content="872" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Portrait of Thoshith A" />
     <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Thoshith A — The Atelier of Systems" />
     <meta
       name="twitter:description"
       content="Founder &amp; Head of Technology of AgroScope Global · Experience across HealthEdge, PayU and AWS."
     />
-    <meta name="twitter:image" content="https://www.athoshith.in/headshot.jpg" />
+    <meta name="twitter:image" content="https://www.athoshith.in/thoshith-a.jpg" />
 
     <!-- Favicon drawn in code (gold monogram on obsidian) -->
     <link
@@ -38,24 +48,79 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080A'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23C9A24B'%3ET%3C/text%3E%3C/svg%3E"
     />
 
-    <!-- Structured data: helps Google connect this site to the person "Thoshith A" -->
+    <!-- Structured data: one linked entity graph — Person + WebSite + ProfilePage.
+         alternateName carries the query variants ("A Thoshith", "Thoshith") the
+         schema-sanctioned way; the #person @id lets external sites (e.g.
+         agro-scope.online's founder schema) reference this exact entity. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Thoshith A",
-        "url": "https://www.athoshith.in/",
-        "image": "https://www.athoshith.in/headshot.jpg",
-        "jobTitle": "Founder & Head of Technology",
-        "email": "mailto:athoshith1@gmail.com",
-        "worksFor": { "@type": "Organization", "name": "AgroScope Global" },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "SRM Institute of Science and Technology"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/thoshith-a-31923128b/",
-          "https://github.com/Thoshith-A"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.athoshith.in/#person",
+            "name": "Thoshith A",
+            "alternateName": ["A Thoshith", "Thoshith"],
+            "givenName": "Thoshith",
+            "familyName": "A",
+            "url": "https://www.athoshith.in/",
+            "mainEntityOfPage": { "@id": "https://www.athoshith.in/#profilepage" },
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.athoshith.in/thoshith-a.jpg",
+              "caption": "Thoshith A",
+              "width": 932,
+              "height": 872
+            },
+            "jobTitle": "Founder & Head of Technology",
+            "email": "mailto:athoshith1@gmail.com",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "AgroScope Global",
+              "url": "https://www.agro-scope.online"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "SRM Institute of Science and Technology",
+              "sameAs": "https://www.srmist.edu.in/"
+            },
+            "knowsAbout": [
+              "Java",
+              "Spring Boot",
+              "Microservices",
+              "Machine Learning",
+              "Generative AI",
+              "AWS Cloud",
+              "Payment Systems",
+              "Product Development"
+            ],
+            "nationality": { "@type": "Country", "name": "India" },
+            "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+            "sameAs": [
+              "https://www.linkedin.com/in/thoshith-a-31923128b/",
+              "https://github.com/Thoshith-A"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.athoshith.in/#website",
+            "url": "https://www.athoshith.in/",
+            "name": "Thoshith A",
+            "alternateName": ["A Thoshith"],
+            "publisher": { "@id": "https://www.athoshith.in/#person" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://www.athoshith.in/#profilepage",
+            "url": "https://www.athoshith.in/",
+            "name": "Thoshith A — Founder & Head of Technology, AgroScope Global",
+            "isPartOf": { "@id": "https://www.athoshith.in/#website" },
+            "mainEntity": { "@id": "https://www.athoshith.in/#person" },
+            "dateCreated": "2026-07-02",
+            "dateModified": "2026-07-02",
+            "inLanguage": "en"
+          }
         ]
       }
     </script>
@@ -69,11 +134,16 @@
           Founder &amp; Head of Technology — AgroScope Global
         </p>
         <p>
-          Final-year Computer Science engineer at SRM Institute of Science and Technology. Experience across
-          HealthEdge, PayU and AWS. Top 1% in India in Programming (Java) and Top 2% in Machine Learning (NPTEL).
+          Thoshith A (also written A Thoshith) is a final-year Computer Science engineer at SRM Institute of Science
+          and Technology — Founder &amp; Head of Technology of AgroScope Global, with experience across HealthEdge,
+          PayU and AWS. Ranked Top 1% in India in Programming (Java) and Top 2% in Machine Learning (NPTEL).
           This experience needs JavaScript &amp; WebGL — please enable JavaScript to view the full cinematic portfolio.
         </p>
-        <p>Email: athoshith1@gmail.com · LinkedIn: linkedin.com/in/thoshith-a-31923128b</p>
+        <p>
+          Email: <a href="mailto:athoshith1@gmail.com" style="color:#C9A24B">athoshith1@gmail.com</a> ·
+          <a href="https://www.linkedin.com/in/thoshith-a-31923128b/" style="color:#C9A24B">LinkedIn</a> ·
+          <a href="https://github.com/Thoshith-A" style="color:#C9A24B">GitHub</a>
+        </p>
       </div>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>

@@ -37,7 +37,7 @@ export default function Contact() {
 
         <Reveal delay={0.15}>
           <p className="label-mono" style={{ marginTop: '2.4rem' }}>
-            {profile.email} · {profile.locationShort}
+            {profile.name} · {profile.email} · {profile.locationShort}
           </p>
         </Reveal>
       </div>
