@@ -6,7 +6,7 @@ import { getLenis } from '../lib/lenis'
 const DURATION = 2200 // ms
 
 /**
- * Cinematic intro. A mono counter ticks 0 → 100 while the scene warms up,
+ * Cinematic intro. A mono counter ticks 1 → 100 while the scene warms up,
  * then hands off (the assembled artifact IS the hero artifact). Skippable,
  * and instant for reduced-motion users.
  */
@@ -15,7 +15,7 @@ export default function Preloader() {
   const setReady = useStore((s) => s.setReady)
   const setProgress = useStore((s) => s.setProgress)
   const reducedMotion = useStore((s) => s.reducedMotion)
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(1)
   const bar = useRef<HTMLSpanElement>(null)
   const done = useRef(false)
 
@@ -43,7 +43,8 @@ export default function Preloader() {
     const tick = (now: number) => {
       const t = Math.min(1, (now - start) / DURATION)
       const eased = 1 - Math.pow(1 - t, 3)
-      const v = Math.round(eased * 100)
+      // clamp to 1..100 — never show 0 or negative
+      const v = Math.min(100, Math.max(1, Math.round(eased * 100)))
       setCount(v)
       setProgress(eased)
       if (bar.current) bar.current.style.transform = `scaleX(${eased})`
@@ -65,7 +66,7 @@ export default function Preloader() {
     <div className={`preloader ${ready ? 'done' : ''}`} aria-hidden={ready}>
       <div className="preloader-inner">
         <div className="preloader-name">{profile.name}</div>
-        <div className="preloader-count">{String(count).padStart(2, '0')}</div>
+        <div className="preloader-count">{count}</div>
         <div className="preloader-bar">
           <span ref={bar} style={{ transform: 'scaleX(0)' }} />
         </div>
