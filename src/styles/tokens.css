@@ -1,0 +1,28 @@
+:root {
+  /* ---- Palette: Obsidian & Gold — a luxury maison ---- */
+  --bg: #0a0a0c; /* obsidian, near-black, warm */
+  --bg-soft: #111114; /* raised surfaces / cards */
+  --bg-deep: #060607; /* deepest wells */
+  --ink: #f0ebe0; /* platinum, warm white */
+  --ink-soft: #c9c3b6; /* readable secondary text — body copy, meta */
+  --ink-dim: #9a958b; /* muted warm grey — labels, de-emphasis */
+  --line: rgba(240, 235, 224, 0.09); /* hairline dividers */
+
+  --accent: #c9a24b; /* signature gold — used with restraint */
+  --accent-2: #e8cf8e; /* bright gold / shimmer highlight */
+  --bronze: #7a6a3a; /* deep bronze for depth */
+  --accent-glow: rgba(201, 162, 75, 0.4);
+
+  /* ---- Type ---- */
+  --font-serif: 'Fraunces Variable', Fraunces, 'Times New Roman', serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* ---- Motion ---- */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-power: cubic-bezier(0.7, 0, 0.3, 1);
+
+  /* ---- Spatial rhythm ---- */
+  --gutter: clamp(1.5rem, 5vw, 7rem);
+  --section-pad: clamp(7rem, 16vh, 14rem);
+}

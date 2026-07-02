@@ -1,0 +1,65 @@
+import { useEffect, useRef } from 'react'
+import SplitText from './SplitText'
+import Reveal from './Reveal'
+import { projects } from '../data/projects'
+import { useStore } from '../lib/store'
+
+/**
+ * Selected work. Each flagship project is presented like a luxury product
+ * page. Hovering a project nudges the artifact toward that project's accent
+ * by reporting a chapter index into the store.
+ */
+export default function Work() {
+  return (
+    <section id="work" className="section" aria-label="Selected work">
+      <div className="container">
+        <Reveal>
+          <p className="section-index">05 — Selected Work</p>
+        </Reveal>
+
+        {projects.map((p) => (
+          <WorkItem key={p.index} project={p} />
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function WorkItem({ project }: { project: (typeof projects)[number] }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const setChapter = useStore((s) => s.setChapter)
+
+  // optional: report into view (kept lightweight; artifact morph is scroll-driven)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver(
+      (e) => e[0].isIntersecting && setChapter(Number(project.index)),
+      { threshold: 0.5 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [project.index, setChapter])
+
+  return (
+    <div ref={ref} className="work-item">
+      <p className="label-mono" style={{ marginBottom: '1.4rem' }}>
+        {project.meta}
+      </p>
+      <SplitText lines={[project.name]} as="h3" className="work-name" />
+      <p className="work-tagline">{project.tagline}</p>
+      <Reveal delay={0.05}>
+        <p className="work-desc" style={{ marginTop: '1.6rem' }}>
+          {project.description}
+        </p>
+        <div className="role-tags" style={{ marginTop: '1.4rem' }}>
+          {project.stack.map((s) => (
+            <span className="chip" key={s}>
+              {s}
+            </span>
+          ))}
+        </div>
+      </Reveal>
+    </div>
+  )
+}
