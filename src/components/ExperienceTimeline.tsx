@@ -33,7 +33,7 @@ function RoleLogo({
       src={logo}
       alt={`${company} logo`}
       onError={() => setOk(false)}
-      loading="eager"
+      loading="lazy"
       decoding="async"
     />
   )

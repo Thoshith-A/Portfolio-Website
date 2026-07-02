@@ -4,6 +4,10 @@ export interface GalleryItem {
   src: string
   /** Optional alt text for screen readers (not shown on screen). */
   alt?: string
+  /** Intrinsic pixel size of the file — lets the browser reserve the right
+   *  space before the image loads (prevents layout shift / CLS). */
+  width?: number
+  height?: number
 }
 
 /**
@@ -12,9 +16,9 @@ export interface GalleryItem {
  * entries freely; each maps to a file in public/gallery/.
  */
 export const gallery: GalleryItem[] = [
-  { src: '/gallery/1773932772292.jpg' },
-  { src: '/gallery/1773933071573.jpg' },
-  { src: '/gallery/1778497367630.jpg' },
-  { src: '/gallery/1770608404382.jpg' },
-  { src: '/gallery/1778259928978.jpg' },
+  { src: '/gallery/1773932772292.jpg', width: 1280, height: 853 },
+  { src: '/gallery/1773933071573.jpg', width: 1280, height: 674 },
+  { src: '/gallery/1778497367630.jpg', width: 1260, height: 919 },
+  { src: '/gallery/1770608404382.jpg', width: 720, height: 1280 },
+  { src: '/gallery/1778259928978.jpg', width: 1280, height: 857 },
 ]

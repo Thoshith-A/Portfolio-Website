@@ -7,8 +7,8 @@ interface Props {
 
 /**
  * The headshot, treated as an editorial cover portrait (4:5) with a gold
- * hairline frame, soft wealth-glow, and a small monogram seal. Drop your
- * photo at public/headshot.jpg; until then a monogram stands in.
+ * hairline frame, soft wealth-glow, and a small monogram seal. Photo lives at
+ * public/thoshith-a.jpg (see profile.ts); until then a monogram stands in.
  */
 export default function ProfilePhoto({ className = '' }: Props) {
   const [ok, setOk] = useState(true)

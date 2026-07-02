@@ -80,6 +80,8 @@ function GalleryTile({ item, index, onOpen }: { item: GalleryItem; index: number
           alt={item.alt ?? `Gallery photo ${index + 1}`}
           loading="lazy"
           decoding="async"
+          width={item.width}
+          height={item.height}
           onError={() => setOk(false)}
         />
       ) : (

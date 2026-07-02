@@ -5,6 +5,12 @@
       "has": [{ "type": "host", "value": "portfolio-website-five-eta-54.vercel.app" }],
       "destination": "https://www.athoshith.in/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "athoshith.in" }],
+      "destination": "https://www.athoshith.in/:path*",
+      "permanent": true
     }
   ],
   "headers": [
@@ -15,7 +21,7 @@
       ]
     },
     {
-      "source": "/(thoshith-a.jpg|headshot.jpg)",
+      "source": "/thoshith-a.jpg",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
       ]

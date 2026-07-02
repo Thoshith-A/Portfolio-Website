@@ -27,13 +27,13 @@ Requires Node 18+ (developed on Node 24).
 
 ## Your headshot
 
-Your photo is already wired in at **`public/headshot.jpg`** and shows in the hero/about when the site opens.
+Your photo is already wired in at **`public/thoshith-a.jpg`** and shows in the hero/about when the site opens. (The name-bearing filename is deliberate — it helps the portrait rank in Google Images for name searches.)
 
-- To replace it, just overwrite `public/headshot.jpg` (square-ish crop works best).
+- To replace it, just overwrite `public/thoshith-a.jpg` (square-ish crop works best) — keep the filename.
 - The framing focus can be nudged via `object-position` in `src/styles/global.css` (`.profile-frame img`).
 - If the file is ever missing, an elegant **"TA" monogram** is shown automatically instead.
 
-> Note: your original drop `Headshot Image.jpg` is still in the project root. It's now redundant (a copy lives in `public/headshot.jpg`) — safe to delete.
+> Note: your original drop `Headshot Image.jpg` is still in the project root. It's now redundant (a copy lives in `public/thoshith-a.jpg`) — safe to delete.
 
 ---
 
@@ -106,7 +106,7 @@ Every visual is generated **in code** — geometry, materials, the studio "HDRI"
 skills constellation, backgrounds, icons (inline SVG), and the favicon. There are **no** stock
 images, no `.glb`/`.gltf` models, no `.hdr` files, and no icon-image packs.
 
-The **only** raster asset is your own **`public/headshot.jpg`**, which you provided.
+The raster assets are your own — the headshot (`public/thoshith-a.jpg`), company logos (`public/logos/`), and gallery photos (`public/gallery/`), all provided by you.
 
 ---
 
