@@ -1,9 +1,21 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "portfolio-website-five-eta-54.vercel.app" }],
+      "destination": "https://www.athoshith.in/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "portfolio-website-five-eta-54.vercel.app" }],
       "destination": "https://www.athoshith.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "athoshith.in" }],
+      "destination": "https://www.athoshith.in/",
       "permanent": true
     },
     {
